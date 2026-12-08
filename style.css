@@ -26,3 +26,21 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.1
 .games p{margin:.2rem 0;color:var(--muted);font-size:.95rem}
 .home h2{font:italic 900 1.5rem/1.2 "Impact","Arial Black",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:2.75rem 0 .2rem}
 .home footer{text-align:center}
+
+/* Game cards with an icon, and the demo video dialog */
+.games li.game{display:flex;gap:1rem;align-items:flex-start}
+.game-icon{position:relative;flex:none;padding:0;border:0;background:none;cursor:pointer;border-radius:22px;line-height:0}
+.game-icon img{width:96px;height:96px;border-radius:22px;box-shadow:0 0 0 1px rgba(255,210,31,.3),0 6px 20px -6px rgba(255,210,31,.45)}
+.play-badge{position:absolute;right:-6px;bottom:-6px;width:34px;height:34px;border-radius:50%;background:var(--accent);box-shadow:0 2px 8px rgba(0,0,0,.45)}
+.play-badge::after{content:"";position:absolute;left:13px;top:10px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent var(--bg)}
+.game-icon:hover img,.game-icon:focus-visible img{box-shadow:0 0 0 2px var(--accent),0 6px 24px -4px rgba(255,210,31,.6)}
+.games p.links{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
+.watch{font:inherit;font-size:.9rem;font-weight:700;color:var(--bg);background:var(--accent);border:0;border-radius:999px;padding:.3rem .85rem;cursor:pointer}
+.watch:hover,.watch:focus-visible{filter:brightness(1.08);box-shadow:0 0 0 3px rgba(255,210,31,.3)}
+.video-box{width:min(64rem,94vw);padding:0;border:1px solid rgba(255,210,31,.3);border-radius:16px;background:var(--bg2);color:var(--fg);overflow:hidden}
+.video-box::backdrop{background:rgba(5,6,15,.82)}
+.video-box video{display:block;width:100%;height:auto;background:#000}
+.video-box p{margin:0;padding:.6rem 1rem .8rem;color:var(--muted);font-size:.9rem}
+.video-box form{position:absolute;top:.5rem;right:.5rem;margin:0;z-index:1}
+.video-box .close{width:2.2rem;height:2.2rem;border:0;border-radius:50%;font-size:1.5rem;line-height:1;color:var(--fg);background:rgba(11,13,28,.75);cursor:pointer}
+.video-box .close:hover{color:var(--accent)}

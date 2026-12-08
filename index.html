@@ -34,14 +34,40 @@
 
 <h2>Games</h2>
 <ul class="games">
-<li>
+<li class="game">
+<button type="button" class="game-icon" data-video="tinybees-demo" aria-label="Play the Tiny Bees demo video">
+<img src="images/tiny-bees-icon-192.png" width="96" height="96" alt="">
+<span class="play-badge" aria-hidden="true"></span>
+</button>
+<div>
 <h3>Tiny Bees</h3>
 <p>Seven days to save the hive. Gather pollen, bonk wasps, beat the bosses!</p>
-<p><a href="tinybees/privacy.html">Privacy policy</a></p>
+<p class="links"><button type="button" class="watch" data-video="tinybees-demo">&#9654; Watch the demo</button> <a href="tinybees/privacy.html">Privacy policy</a></p>
+</div>
 </li>
 </ul>
 
+<dialog id="tinybees-demo" class="video-box" aria-label="Tiny Bees demo video">
+<form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+<video controls playsinline muted preload="none" width="1280" height="720" poster="videos/tiny-bees-demo-poster.jpg">
+<source src="videos/tiny-bees-demo.webm" type="video/webm">
+<source src="videos/tiny-bees-demo.mp4" type="video/mp4">
+</video>
+<p>Real gameplay from Tiny Bees: the title screen, the honeycomb hive and a flight over the meadow.</p>
+</dialog>
+
 <footer>&copy; 2026 Angry Lemon, Denmark. All rights reserved.</footer>
 </main>
+<script>
+// Demo videos: a game's icon or "Watch the demo" opens its video in a dialog; closing it stops the video.
+document.querySelectorAll('[data-video]').forEach(function (b) {
+  var d = document.getElementById(b.dataset.video);
+  if (!d || !d.showModal) return;
+  var v = d.querySelector('video');
+  b.addEventListener('click', function () { d.showModal(); v.play().catch(function () {}); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  d.addEventListener('close', function () { v.pause(); v.currentTime = 0; });
+});
+</script>
 </body>
 </html>
