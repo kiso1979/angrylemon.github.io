@@ -45,7 +45,27 @@
 <p class="links"><button type="button" class="watch" data-video="tinybees-demo">&#9654; Watch the demo</button> <a href="tinybees/privacy.html">Privacy policy</a></p>
 </div>
 </li>
+<li class="game">
+<button type="button" class="game-icon" data-video="tinymouse-demo" aria-label="Play the Tiny Mouse demo video">
+<img src="images/tiny-mouse-icon-192.png" width="96" height="96" alt="">
+<span class="play-badge" aria-hidden="true"></span>
+</button>
+<div>
+<h3>Tiny Mouse</h3>
+<p>Big house, tiny mouse, lots of cheese. Dodge the traps, tiptoe past the cats and run home!</p>
+<p class="links"><button type="button" class="watch" data-video="tinymouse-demo">&#9654; Watch the demo</button></p>
+</div>
+</li>
 </ul>
+
+<dialog id="tinymouse-demo" class="video-box" aria-label="Tiny Mouse demo video">
+<form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+<video controls playsinline muted preload="none" width="1280" height="720" poster="videos/tiny-mouse-demo-poster.jpg">
+<source src="videos/tiny-mouse-demo.webm" type="video/webm">
+<source src="videos/tiny-mouse-demo.mp4" type="video/mp4">
+</video>
+<p>Real gameplay from Tiny Mouse: the title screen, the level picker and the first level, Kitchen floor, with all three big cheeses.</p>
+</dialog>
 
 <dialog id="tinybees-demo" class="video-box" aria-label="Tiny Bees demo video">
 <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
