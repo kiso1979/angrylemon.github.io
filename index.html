@@ -59,6 +59,11 @@
 </li>
 </ul>
 
+<aside id="ad-slot" class="ad-slot" aria-label="Advertisement" hidden>
+<p class="ad-label">Advertisement</p>
+<div class="ad-box"></div>
+</aside>
+
 <dialog id="tinymouse-demo" class="video-box" aria-label="Tiny Mouse demo video">
 <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
 <video controls playsinline muted preload="none" width="1280" height="720" poster="videos/tiny-mouse-demo-poster.jpg">
@@ -94,5 +99,6 @@ document.querySelectorAll('[data-video]').forEach(function (b) {
   d.addEventListener('close', function () { v.pause(); v.currentTime = 0; });
 });
 </script>
+<script src="ads.js"></script>
 </body>
 </html>
