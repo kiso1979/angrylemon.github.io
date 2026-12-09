@@ -3,7 +3,7 @@
 Static pages served by GitHub Pages (no build step, no external requests).
 
 - `index.html`: home page with the Angry Lemon hero banner
-- `tinybees/privacy.html`: privacy policy for Tiny Bees and the other Tiny Universe games (linked from Play Console)
+- `tinybees/privacy.html`: privacy policy for Tiny Bees and Tiny Mouse (linked from Play Console, both game cards and every page footer)
 - `style.css`: shared dark navy / lemon yellow look
 - `images/`: hero banner (768 and 1536 px, JPEG + WebP) and `og-image.jpg` (1200x630 link preview)
 - `images/tiny-bees-icon-192.png`, `images/tiny-mouse-icon-192.png`: game icons on the home page cards (the Mouse one is the Tiny Universe hub icon on a tile)
