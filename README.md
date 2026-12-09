@@ -5,7 +5,9 @@ Static pages served by GitHub Pages (no build step, no external requests).
 - `index.html`: home page with the Angry Lemon hero banner
 - `tinybees/privacy.html`: privacy policy for Tiny Bees and Tiny Mouse (linked from Play Console, both game cards and every page footer)
 - `terms.html`: terms of use for Tiny Bees and Tiny Mouse (from the Terms draft v3, cut to what ships: free, no ads, no purchases)
-- `da/privatliv.html`, `da/vilkaar.html`: Danish privacy policy (a translation of the English one, which stays the official text) and Danish terms. Keep them in step with the English pages.
+- `da/privatliv.html`, `da/vilkaar.html`: Danish privacy policy and terms.
+
+**Languages (Kim, 9 Dec 2026):** English is the original. The Danish pages are a faithful, sentence-for-sentence translation of the English pages, with nothing added or left out (only links and the language switch differ). Whenever `tinybees/privacy.html` or `terms.html` changes, change `da/privatliv.html` or `da/vilkaar.html` in the same commit, with the same "last updated" date.
 - `style.css`: shared dark navy / lemon yellow look
 - `images/`: hero banner (768 and 1536 px, JPEG + WebP) and `og-image.jpg` (1200x630 link preview). The banner is retouched (9 Dec 2026) to hold no third-party logos or characters: own book titles, an own stylized angry-lemon icon on the wall poster, an own toy dinosaur on the desk, Tiny Bees on the monitor, a yellow pad light. Keep it that way when it is replaced.
 - `images/tiny-bees-icon-192.png`, `images/tiny-mouse-icon-192.png`: game icons on the home page cards (the Mouse one is the Tiny Universe hub icon on a tile)
