@@ -15,6 +15,7 @@ Static pages served by GitHub Pages (no build step, no external requests).
 - `ads.js`: banner ad slot under the game cards, labelled "Advertisement", plus its own consent banner ("Yes, show ads" / "No thanks", equally easy; no ad code loads before Yes; "Ad settings" in the footer reopens it). **Off** (`enabled: false`): it then loads nothing, stores nothing and shows nothing. Add `?adpreview` to the address to see the placeholder and the consent banner.
 - Game cards: each has a hidden "Get it on Google Play" link. When an app is live: remove its Coming soon tag and the `hidden` attribute. The Tiny Mouse app id (`dk.angrylemon.tinymouse`) is not confirmed yet.
 - `favicon.ico`, `favicon.png`, `apple-touch-icon.png`: lemon mascot crop
+- `google8e06064747660d6f.html`: Google Search Console verification file for the property `https://kiso1979.github.io/angrylemon.github.io/` (11 Dec 2026). Not linked from any page. Keep it exactly as Google issued it and never delete it, or the verification is lost. Google only accepts it at the root of the verified property, so it can't move into a subfolder.
 
 Source text of the policy: `docs/store/privacy-policy.md` in the Tiny-Robots repo. Keep both in step.
 
