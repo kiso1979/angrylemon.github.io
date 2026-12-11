@@ -16,6 +16,7 @@ Static pages served by GitHub Pages (no build step, no external requests).
 - Game cards: each has a hidden "Get it on Google Play" link. When an app is live: remove its Coming soon tag and the `hidden` attribute. The Tiny Mouse app id (`dk.angrylemon.tinymouse`) is not confirmed yet.
 - `favicon.ico`, `favicon.png`, `apple-touch-icon.png`: lemon mascot crop
 - `google8e06064747660d6f.html`: Google Search Console verification file for the property `https://kiso1979.github.io/angrylemon.github.io/` (11 Dec 2026). Not linked from any page. Keep it exactly as Google issued it and never delete it, or the verification is lost. Google only accepts it at the root of the verified property, so it can't move into a subfolder.
+- `google-verify/`: drop folder for Google verification files (Kim, 11 Dec 2026), not linked anywhere and with no index page. Holds a copy of the current file. A file here only verifies a URL-prefix property ending in `/google-verify/`; to verify the whole site, a new file must also go at the site root.
 
 Source text of the policy: `docs/store/privacy-policy.md` in the Tiny-Robots repo. Keep both in step.
 
